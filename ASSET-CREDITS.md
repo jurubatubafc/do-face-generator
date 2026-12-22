@@ -348,3 +348,13 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
 
 **Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+
+### Jack Osbourne by Gage Skidmore
+
+**Referência / Reference:** [Jack Osbourne by Gage Skidmore](<https://commons.wikimedia.org/wiki/File:Jack_Osbourne_by_Gage_Skidmore.jpg>), Gage Skidmore. [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+**Arquivos / Files:** `face-db/13-Netherlands-Midfielder-p.jpg`, `face-db/19-Netherlands-Midfielder-p.jpg`, `face-db/30-Netherlands-Midfielder-p.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+**Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
