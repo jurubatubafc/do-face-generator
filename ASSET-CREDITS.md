@@ -358,3 +358,29 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
 
 **Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+### Demián Bichir by Gage Skidmore
+
+**Referência / Reference:** [Demián Bichir by Gage Skidmore](<https://commons.wikimedia.org/wiki/File:Demi%C3%A1n_Bichir_by_Gage_Skidmore.jpg>), Gage Skidmore. [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+**Arquivos / Files:** `face-db/13-Bangladesh-Defender-o.jpg`, `face-db/19-Bangladesh-Defender-o.jpg`, `face-db/30-Bangladesh-Defender-o.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+**Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+### Dustin Hoffman on set of "Lenny" 1974
+
+**Referência / Reference:** [Dustin Hoffman on set of "Lenny" 1974](<https://commons.wikimedia.org/wiki/File:Dustin_Hoffman_on_set_of_%22Lenny%22_1974.jpg>), Arettia Smith Fildi. [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>).
+
+**Arquivos / Files:** `face-db/13-Greece-Midfielder-q.jpg`, `face-db/19-Greece-Midfielder-q.jpg`, `face-db/30-Greece-Midfielder-q.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+### Bobby Cannavale 2009
+
+**Referência / Reference:** [Bobby Cannavale 2009](<https://commons.wikimedia.org/wiki/File:Bobby_Cannavale_2009.jpg>), Drama League (crop: RanZag). [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>).
+
+**Arquivos / Files:** `face-db/13-France-Goalkeeper-r.jpg`, `face-db/19-France-Goalkeeper-r.jpg`, `face-db/30-France-Goalkeeper-r.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
