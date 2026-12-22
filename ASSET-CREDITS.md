@@ -262,3 +262,11 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
 
 **Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+### Zach Braff 2011 Shankbone.JPG
+
+**Referência / Reference:** [Zach Braff 2011 Shankbone.JPG](<https://commons.wikimedia.org/wiki/File:Zach_Braff_2011_Shankbone.JPG>), David Shankbone. [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0/>).
+
+**Arquivos / Files:** `face-db/13-Estonia-Defender-z.jpg`, `face-db/19-Estonia-Defender-z.jpg`, `face-db/30-Estonia-Defender-z.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
