@@ -300,3 +300,33 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
 
 **Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+### Ben Affleck in 2017 by Gage Skidmore
+
+**Referência / Reference:** [Ben Affleck in 2017 by Gage Skidmore](<https://commons.wikimedia.org/wiki/File:Ben_Affleck_in_2017_by_Gage_Skidmore.jpg>), Gage Skidmore. [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+
+**Arquivos / Files:** `face-db/13-Czech Republic-Defender-w.jpg`, `face-db/19-Czech Republic-Defender-w.jpg`, `face-db/30-Czech Republic-Defender-w.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+**Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+
+### Michael Fassbender by Gage Skidmore
+
+**Referência / Reference:** [Michael Fassbender by Gage Skidmore](<https://commons.wikimedia.org/wiki/File:Michael_Fassbender_by_Gage_Skidmore.jpg>), Gage Skidmore. [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+**Arquivos / Files:** `face-db/13-United States-Goalkeeper-y.jpg`, `face-db/19-United States-Goalkeeper-y.jpg`, `face-db/30-United States-Goalkeeper-y.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+**Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+### Ulrich Thomsen
+
+**Referência / Reference:** [Ulrich Thomsen](<https://commons.wikimedia.org/wiki/File:Ulrich_Thomsen.jpg>), Paul Katzenberger. [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+
+**Arquivos / Files:** `face-db/13-Slovakia-Forward-t.jpg`, `face-db/19-Slovakia-Forward-t.jpg`, `face-db/30-Slovakia-Forward-t.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+**Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
