@@ -156,3 +156,11 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Arquivos / Files:** `face-db/13-Albania-Forward-z.jpg`, `face-db/19-Albania-Forward-z.jpg`, `face-db/30-Albania-Forward-z.jpg`.
 
 **Alterações / Changes:** recorte para referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
+
+### Stanley Tucci 2010
+
+**Referência / Reference:** [Stanley Tucci 2010](<https://commons.wikimedia.org/wiki/File:Stanley_Tucci_2010.jpg>), Nick Step. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+**Arquivos / Files:** `face-db/13-Denmark-Goalkeeper-q.jpg`, `face-db/19-Denmark-Goalkeeper-q.jpg`, `face-db/30-Denmark-Goalkeeper-q.jpg`.
+
+**Alterações / Changes:** recorte para referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
