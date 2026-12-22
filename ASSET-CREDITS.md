@@ -384,3 +384,11 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Arquivos / Files:** `face-db/13-France-Goalkeeper-r.jpg`, `face-db/19-France-Goalkeeper-r.jpg`, `face-db/30-France-Goalkeeper-r.jpg`.
 
 **Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+### Zac Efron 6, 2012
+
+**Referência / Reference:** [Zac Efron 6, 2012](<https://commons.wikimedia.org/wiki/File:Zac_Efron_6%2C_2012.jpg>), Ivo Duran. [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>).
+
+**Arquivos / Files:** `face-db/13-Latvia-Midfielder-r.jpg`, `face-db/19-Latvia-Midfielder-r.jpg`, `face-db/30-Latvia-Midfielder-r.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
