@@ -100,3 +100,35 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Arquivos / Files:** `face-db/13-Argentina-Goalkeeper-j.jpg`, `face-db/19-Argentina-Goalkeeper-j.jpg`, `face-db/30-Argentina-Goalkeeper-j.jpg`.
 
 **Alterações / Changes:** recorte de referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade; ajuste localizado de cor sob o maxilar / cropped visual reference; created a fictional player with original uniform, setting and age variants; localized chroma correction under the jaw.
+
+### John Mahoney 1994
+
+**Referência / Reference:** [John Mahoney 1994](<https://commons.wikimedia.org/wiki/File:John_Mahoney_1994.JPG>), Alan Light. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+**Arquivos / Files:** `face-db/13-Iceland-Forward-h.jpg`, `face-db/19-Iceland-Forward-h.jpg`, `face-db/30-Iceland-Forward-h.jpg`.
+
+**Alterações / Changes:** recorte para referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
+
+### Jeff Daniels 2013
+
+**Referência / Reference:** [Jeff Daniels 2013](<https://commons.wikimedia.org/wiki/File:Jeff_Daniels_2013.jpg>), J James Joiner / TheAHL. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+**Arquivos / Files:** `face-db/13-Turkey-Defender-l.jpg`, `face-db/19-Turkey-Defender-l.jpg`, `face-db/30-Turkey-Defender-l.jpg`.
+
+**Alterações / Changes:** recorte para referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
+
+### WillemDafoe09TIFF
+
+**Referência / Reference:** [WillemDafoe09TIFF](<https://commons.wikimedia.org/wiki/File:WillemDafoe09TIFF.jpg>), gdcgraphics. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+**Arquivos / Files:** `face-db/13-Denmark-Goalkeeper-z.jpg`, `face-db/19-Denmark-Goalkeeper-z.jpg`, `face-db/30-Denmark-Goalkeeper-z.jpg`.
+
+**Alterações / Changes:** recorte para referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
+
+### Benicio del Toro crop
+
+**Referência / Reference:** [Benicio del Toro crop](<https://commons.wikimedia.org/wiki/File:Benicio_del_Toro_crop.jpg>), LinaRojas. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+**Arquivos / Files:** `face-db/13-Serbia-Forward-z.jpg`, `face-db/19-Serbia-Forward-z.jpg`, `face-db/30-Serbia-Forward-z.jpg`.
+
+**Alterações / Changes:** recorte para referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
