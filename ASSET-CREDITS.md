@@ -392,3 +392,11 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Arquivos / Files:** `face-db/13-Latvia-Midfielder-r.jpg`, `face-db/19-Latvia-Midfielder-r.jpg`, `face-db/30-Latvia-Midfielder-r.jpg`.
 
 **Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+### Scott Glenn 2011 Shankbone
+
+**Referência / Reference:** [Scott Glenn 2011 Shankbone](<https://commons.wikimedia.org/wiki/File:Scott_Glenn_2011_Shankbone.JPG>), David Shankbone. [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0/>).
+
+**Arquivos / Files:** `face-db/13-Germany-Forward-v.jpg`, `face-db/19-Germany-Forward-v.jpg`, `face-db/30-Germany-Forward-v.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
