@@ -290,3 +290,13 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
 
 **Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+
+### Kieran Culkin by Gage Skidmore
+
+**Referência / Reference:** [Kieran Culkin by Gage Skidmore](<https://commons.wikimedia.org/wiki/File:Kieran_Culkin_by_Gage_Skidmore.jpg>), Gage Skidmore. [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+**Arquivos / Files:** `face-db/13-Latvia-Midfielder-o.jpg`, `face-db/19-Latvia-Midfielder-o.jpg`, `face-db/30-Latvia-Midfielder-o.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+**Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
