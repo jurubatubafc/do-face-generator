@@ -132,3 +132,27 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Arquivos / Files:** `face-db/13-Serbia-Forward-z.jpg`, `face-db/19-Serbia-Forward-z.jpg`, `face-db/30-Serbia-Forward-z.jpg`.
 
 **Alterações / Changes:** recorte para referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
+
+### Kaka 17
+
+**Referência / Reference:** [Kaka 17](<https://commons.wikimedia.org/wiki/File:Kaka_17.jpg>), Roscoe Myrick. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+**Arquivos / Files:** `face-db/13-Moldova-Midfielder-h.jpg`, `face-db/19-Moldova-Midfielder-h.jpg`, `face-db/30-Moldova-Midfielder-h.jpg`.
+
+**Alterações / Changes:** recorte para referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
+
+### Zanetti 2012
+
+**Referência / Reference:** [Zanetti 2012](<https://commons.wikimedia.org/wiki/File:Zanetti_2012.jpg>), Roberta Accettulli. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+**Arquivos / Files:** `face-db/13-Argentina-Goalkeeper-h.jpg`, `face-db/19-Argentina-Goalkeeper-h.jpg`, `face-db/30-Argentina-Goalkeeper-h.jpg`.
+
+**Alterações / Changes:** recorte para referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
+
+### John Lithgow
+
+**Referência / Reference:** [John Lithgow](<https://commons.wikimedia.org/wiki/File:John_Lithgow.jpg>), Alan Light. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+**Arquivos / Files:** `face-db/13-Albania-Forward-z.jpg`, `face-db/19-Albania-Forward-z.jpg`, `face-db/30-Albania-Forward-z.jpg`.
+
+**Alterações / Changes:** recorte para referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
