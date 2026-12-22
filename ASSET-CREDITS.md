@@ -1,0 +1,70 @@
+# Créditos dos retratos / Portrait credits
+
+Referências visuais para jogadores fictícios. Nenhuma foto-fonte está incluída. Os créditos não indicam participação ou endosso das pessoas retratadas ou dos autores.
+Visual references for fictional players. No source photographs are included. Credits do not imply participation or endorsement by the people depicted or the photographers.
+
+As licenças dos retratos derivados abaixo aplicam-se somente aos arquivos listados, não ao jogo, ao repositório inteiro ou a outros retratos.
+Licenses for the adapted portraits below apply only to the listed files, not to the game, the repository as a whole, or other portraits.
+
+### Eddie Redmayne MFF Portrait
+
+**Referência / Reference:** [Eddie Redmayne MFF Portrait](<https://commons.wikimedia.org/wiki/File:Eddie_Redmayne_MFF_Portrait.jpg>), Neil Grabowsky. [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>).
+
+**Arquivos / Files:** `face-db/13-Belgium-Midfielder-j.jpg`, `face-db/19-Belgium-Midfielder-j.jpg`, `face-db/30-Belgium-Midfielder-j.jpg`.
+
+**Alterações / Changes:** recorte de referência visual; criação de retratos fictícios com uniforme e cenário próprios e variações de idade / cropped visual reference; created fictional portraits with original uniform, setting and age variants.
+
+### DirkNowitzki
+
+**Referência / Reference:** [DirkNowitzki](<https://commons.wikimedia.org/wiki/File:DirkNowitzki.jpg>), Keith Allison. [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+
+**Arquivos / Files:** `face-db/13-Bosnia and Herzegovina-Forward-h.jpg`, `face-db/19-Bosnia and Herzegovina-Forward-h.jpg`, `face-db/30-Bosnia and Herzegovina-Forward-h.jpg`.
+
+**Alterações / Changes:** recorte de referência visual; criação de retratos fictícios com uniforme e cenário próprios e variações de idade / cropped visual reference; created fictional portraits with original uniform, setting and age variants.
+
+**Licença dos retratos derivados individuais / License for the individual adapted portraits:** [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+
+### Patrick Stewart 2012
+
+**Referência / Reference:** [Patrick Stewart 2012](<https://commons.wikimedia.org/wiki/File:Patrick_Stewart_2012.jpg>), Anders Krusberg / Peabody Awards. [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>).
+
+**Arquivos / Files:** `face-db/13-Canada-Goalkeeper-h.jpg`, `face-db/19-Canada-Goalkeeper-h.jpg`, `face-db/30-Canada-Goalkeeper-h.jpg`.
+
+**Alterações / Changes:** recorte de referência visual; criação de retratos fictícios com uniforme e cenário próprios e variações de idade / cropped visual reference; created fictional portraits with original uniform, setting and age variants.
+
+### Cristiano Ronaldo in 2018
+
+**Referência / Reference:** [Cristiano Ronaldo in 2018](<https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_in_2018.jpg>), Anna Nessi / Анна Нэсси. [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+**Arquivos / Files:** `face-db/13-Colombia-Defender-h.jpg`, `face-db/19-Colombia-Defender-h.jpg`, `face-db/30-Colombia-Defender-h.jpg`.
+
+**Alterações / Changes:** recorte de referência visual; criação de retratos fictícios com uniforme e cenário próprios e variações de idade / cropped visual reference; created fictional portraits with original uniform, setting and age variants.
+
+**Licença dos retratos derivados individuais / License for the individual adapted portraits:** [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+### Gordon Ramsay (8005696455) (cropped)
+
+**Referência / Reference:** [Gordon Ramsay (8005696455) (cropped)](<https://commons.wikimedia.org/wiki/File:Gordon_Ramsay_(8005696455)_(cropped).jpg>), Abi Skipp. [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>).
+
+**Arquivos / Files:** `face-db/13-Croatia-Goalkeeper-h.jpg`, `face-db/19-Croatia-Goalkeeper-h.jpg`, `face-db/30-Croatia-Goalkeeper-h.jpg`.
+
+**Alterações / Changes:** recorte de referência visual; criação de retratos fictícios com uniforme e cenário próprios e variações de idade / cropped visual reference; created fictional portraits with original uniform, setting and age variants. Ajuste visual localizado de uniforme / Local uniform touch-up.
+
+### Bill goldberg
+
+**Referência / Reference:** [Bill goldberg](<https://commons.wikimedia.org/wiki/File:Bill_goldberg.jpg>), Adam Rickert / U.S. Navy; Commons-cropped official-duty photo. [US Government public domain](<https://creativecommons.org/publicdomain/mark/1.0/>).
+
+**Arquivos / Files:** `face-db/13-Iceland-Defender-i.jpg`, `face-db/19-Iceland-Defender-i.jpg`, `face-db/30-Iceland-Defender-i.jpg`.
+
+**Alterações / Changes:** recorte de referência visual; criação de retratos fictícios com uniforme e cenário próprios e variações de idade / cropped visual reference; created fictional portraits with original uniform, setting and age variants.
+
+### Michael Fassbender (6998770627)
+
+**Referência / Reference:** [Michael Fassbender (6998770627)](<https://commons.wikimedia.org/wiki/File:Michael_Fassbender_(6998770627).jpg>), Gage Skidmore. [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+
+**Arquivos / Files:** `face-db/13-Sweden-Defender-h.jpg`, `face-db/19-Sweden-Defender-h.jpg`, `face-db/30-Sweden-Defender-h.jpg`.
+
+**Alterações / Changes:** recorte de referência visual; criação de retratos fictícios com uniforme e cenário próprios e variações de idade / cropped visual reference; created fictional portraits with original uniform, setting and age variants.
+
+**Licença dos retratos derivados individuais / License for the individual adapted portraits:** [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+
