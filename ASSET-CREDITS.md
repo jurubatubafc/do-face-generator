@@ -270,3 +270,23 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Arquivos / Files:** `face-db/13-Estonia-Defender-z.jpg`, `face-db/19-Estonia-Defender-z.jpg`, `face-db/30-Estonia-Defender-z.jpg`.
 
 **Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+### Jeremy Strong 2014
+
+**Referência / Reference:** [Jeremy Strong 2014](<https://commons.wikimedia.org/wiki/File:Jeremy_Strong_2014.jpg>), gdcgraphics. [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+
+**Arquivos / Files:** `face-db/13-England-Defender-n.jpg`, `face-db/19-England-Defender-n.jpg`, `face-db/30-England-Defender-n.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+**Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+
+### Sam Claflin 2011
+
+**Referência / Reference:** [Sam Claflin 2011](<https://commons.wikimedia.org/wiki/File:Sam_Claflin_2011.jpg>), dalekhelen. [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+
+**Arquivos / Files:** `face-db/13-Romania-Defender-x.jpg`, `face-db/19-Romania-Defender-x.jpg`, `face-db/30-Romania-Defender-x.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+**Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
