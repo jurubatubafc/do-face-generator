@@ -400,3 +400,11 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Arquivos / Files:** `face-db/13-Germany-Forward-v.jpg`, `face-db/19-Germany-Forward-v.jpg`, `face-db/30-Germany-Forward-v.jpg`.
 
 **Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+### Andrew Lincoln October 2014
+
+**Referência / Reference:** [Andrew Lincoln October 2014](<https://commons.wikimedia.org/wiki/File:Andrew_Lincoln_October_2014.jpg>), Casey Florig. [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>).
+
+**Arquivos / Files:** `face-db/13-Japan-Defender-q.jpg`, `face-db/19-Japan-Defender-q.jpg`, `face-db/30-Japan-Defender-q.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
