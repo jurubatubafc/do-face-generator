@@ -172,3 +172,11 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Arquivos / Files:** `face-db/13-Moldova-Midfielder-i.jpg`, `face-db/19-Moldova-Midfielder-i.jpg`, `face-db/30-Moldova-Midfielder-i.jpg`.
 
 **Alterações / Changes:** recorte para referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
+
+### Daniel Baldwin 2016
+
+**Referência / Reference:** [Daniel Baldwin 2016](<https://commons.wikimedia.org/wiki/File:Daniel_Baldwin_2016.png>), thepaparazzigamer. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+**Arquivos / Files:** `face-db/13-Moldova-Defender-i.jpg`, `face-db/19-Moldova-Defender-i.jpg`, `face-db/30-Moldova-Defender-i.jpg`.
+
+**Alterações / Changes:** recorte para referência visual e recriação como jogador fictício com roupa, cenário e idades próprios / cropped visual reference; created original fictional player with own kit, setting and age variants.
