@@ -416,3 +416,11 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Arquivos / Files:** `face-db/13-Canada-Goalkeeper-j.jpg`, `face-db/19-Canada-Goalkeeper-j.jpg`, `face-db/30-Canada-Goalkeeper-j.jpg`.
 
 **Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+### Michael Buffer 2026
+
+**Reference:** [Michael Buffer 2026](https://commons.wikimedia.org/wiki/File:Michael_Buffer_2026.png), あかさななた. [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+**Files:** `face-db/13-South Korea-Midfielder-q.jpg`, `face-db/19-South Korea-Midfielder-q.jpg`, `face-db/30-South Korea-Midfielder-q.jpg`.
+
+**Changes:** cropped visual reference; created a fictional player in three age variants with a distinct kit and background; restored jersey-collar fabric.
