@@ -208,3 +208,29 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Alterações / Changes:** recortes para referência facial; criação de personagem fictício com roupa, cenário e variações de idade próprios / cropped facial references; original fictional sports character with independently created outfit, environment and age variants.
 
 **Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+### Jai Courtney 1 2012
+
+**Referência / Reference:** [Jai Courtney 1 2012](<https://commons.wikimedia.org/wiki/File:Jai_Courtney_1_2012.jpg>), Eva Rinaldi. [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+
+**Arquivos / Files:** `face-db/13-Bosnia and Herzegovina-Forward-j.jpg`, `face-db/19-Bosnia and Herzegovina-Forward-j.jpg`, `face-db/30-Bosnia and Herzegovina-Forward-j.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+**Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+
+### Rami Malek in 2015 (portrait crop)
+
+**Referência / Reference:** [Rami Malek in 2015 (portrait crop)](<https://commons.wikimedia.org/wiki/File:Rami_Malek_in_2015_(portrait_crop).jpg>), Dominick D. [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>).
+
+**Arquivos / Files:** `face-db/13-Thailand-Goalkeeper-o.jpg`, `face-db/19-Thailand-Goalkeeper-o.jpg`, `face-db/30-Thailand-Goalkeeper-o.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+### Andrea Pirlo press conference Euro 2012
+
+**Referência / Reference:** [Andrea Pirlo press conference Euro 2012](<https://commons.wikimedia.org/wiki/File:Andrea_Pirlo_press_conference_Euro_2012.jpg>), Piotr Drabik. [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>).
+
+**Arquivos / Files:** `face-db/13-United States-Forward-q.jpg`, `face-db/19-United States-Forward-q.jpg`, `face-db/30-United States-Forward-q.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
