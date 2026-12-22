@@ -164,3 +164,11 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Arquivos / Files:** `face-db/13-Denmark-Goalkeeper-q.jpg`, `face-db/19-Denmark-Goalkeeper-q.jpg`, `face-db/30-Denmark-Goalkeeper-q.jpg`.
 
 **Alterações / Changes:** recorte para referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
+
+### Hero Fiennes-Tiffin NYC 2019
+
+**Referência / Reference:** [Hero Fiennes-Tiffin NYC 2019](<https://commons.wikimedia.org/wiki/File:Hero_Fiennes-Tiffin_NYC_2019.png>), LovelyLikeLaura. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+**Arquivos / Files:** `face-db/13-Moldova-Midfielder-i.jpg`, `face-db/19-Moldova-Midfielder-i.jpg`, `face-db/30-Moldova-Midfielder-i.jpg`.
+
+**Alterações / Changes:** recorte para referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
