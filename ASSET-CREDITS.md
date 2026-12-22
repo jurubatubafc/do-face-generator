@@ -180,3 +180,31 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Arquivos / Files:** `face-db/13-Moldova-Defender-i.jpg`, `face-db/19-Moldova-Defender-i.jpg`, `face-db/30-Moldova-Defender-i.jpg`.
 
 **Alterações / Changes:** recorte para referência visual e recriação como jogador fictício com roupa, cenário e idades próprios / cropped visual reference; created original fictional player with own kit, setting and age variants.
+
+### JKSimmons07TIFF (cropped)
+
+**Referência / Reference:** [JKSimmons07TIFF (cropped)](<https://commons.wikimedia.org/wiki/File:JKSimmons07TIFF_(cropped).jpg>), gdcgraphics. [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>).
+
+**Arquivos / Files:** `face-db/13-Colombia-Defender-j.jpg`, `face-db/19-Colombia-Defender-j.jpg`, `face-db/30-Colombia-Defender-j.jpg`.
+
+**Alterações / Changes:** recortes para referência facial; criação de personagem fictício com roupa, cenário e variações de idade próprios / cropped facial references; original fictional sports character with independently created outfit, environment and age variants.
+
+### Stephen Graham
+
+**Referência / Reference:** [Stephen Graham](<https://commons.wikimedia.org/wiki/File:Stephen_Graham.jpg>), Raph_PH. [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>).
+
+**Arquivos / Files:** `face-db/13-Netherlands-Forward-y.jpg`, `face-db/19-Netherlands-Forward-y.jpg`, `face-db/30-Netherlands-Forward-y.jpg`.
+
+**Alterações / Changes:** recortes para referência facial; criação de personagem fictício com roupa, cenário e variações de idade próprios / cropped facial references; original fictional sports character with independently created outfit, environment and age variants.
+
+### Clancy Brown by Gage Skidmore 2
+
+**Referência / Reference:** [Clancy Brown by Gage Skidmore 2](<https://commons.wikimedia.org/wiki/File:Clancy_Brown_by_Gage_Skidmore_2.jpg>), Gage Skidmore. [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+**Segunda referência / Second reference:** [Clancy Brown](<https://commons.wikimedia.org/wiki/File:Clancy_Brown.jpg>), Kim via Gateman1997. [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+**Arquivos / Files:** `face-db/13-Iceland-Forward-i.jpg`, `face-db/19-Iceland-Forward-i.jpg`, `face-db/30-Iceland-Forward-i.jpg`.
+
+**Alterações / Changes:** recortes para referência facial; criação de personagem fictício com roupa, cenário e variações de idade próprios / cropped facial references; original fictional sports character with independently created outfit, environment and age variants.
+
+**Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
