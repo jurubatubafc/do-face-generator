@@ -408,3 +408,11 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Arquivos / Files:** `face-db/13-Japan-Defender-q.jpg`, `face-db/19-Japan-Defender-q.jpg`, `face-db/30-Japan-Defender-q.jpg`.
 
 **Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+### LL Cool J in 2017
+
+**Referência / Reference:** [LL Cool J in 2017](<https://commons.wikimedia.org/wiki/File:LL_Cool_J_in_2017.jpg>), U.S. State Department. [Public domain (US federal government)](<https://commons.wikimedia.org/wiki/File:LL_Cool_J_in_2017.jpg#Licensing>).
+
+**Arquivos / Files:** `face-db/13-Canada-Goalkeeper-j.jpg`, `face-db/19-Canada-Goalkeeper-j.jpg`, `face-db/30-Canada-Goalkeeper-j.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
