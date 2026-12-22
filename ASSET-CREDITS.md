@@ -92,3 +92,11 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Arquivos / Files:** `face-db/13-Sweden-Goalkeeper-r.jpg`, `face-db/19-Sweden-Goalkeeper-r.jpg`, `face-db/30-Sweden-Goalkeeper-r.jpg`.
 
 **Alterações / Changes:** recorte de referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
+
+### Saul Rubinek SDCC 2013
+
+**Referência / Reference:** [Saul Rubinek SDCC 2013](<https://commons.wikimedia.org/wiki/File:Saul_Rubinek_SDCC_2013.jpg>), Keith McDuffee. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+**Arquivos / Files:** `face-db/13-Argentina-Goalkeeper-j.jpg`, `face-db/19-Argentina-Goalkeeper-j.jpg`, `face-db/30-Argentina-Goalkeeper-j.jpg`.
+
+**Alterações / Changes:** recorte de referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade; ajuste localizado de cor sob o maxilar / cropped visual reference; created a fictional player with original uniform, setting and age variants; localized chroma correction under the jaw.
