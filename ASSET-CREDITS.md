@@ -424,3 +424,13 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Files:** `face-db/13-South Korea-Midfielder-q.jpg`, `face-db/19-South Korea-Midfielder-q.jpg`, `face-db/30-South Korea-Midfielder-q.jpg`.
 
 **Changes:** cropped visual reference; created a fictional player in three age variants with a distinct kit and background; restored jersey-collar fabric.
+
+### James Hetfield in 2008
+
+**Reference:** [Origin 3319961584.jpg](https://commons.wikimedia.org/wiki/File:Origin_3319961584.jpg), Cabeçudocobra (current Commons credit); Janesdead (historical file credit). [CC BY-SA 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/).
+
+**Files:** `face-db/13-Turkey-Goalkeeper-i.jpg`, `face-db/19-Turkey-Goalkeeper-i.jpg`, `face-db/30-Turkey-Goalkeeper-i.jpg`.
+
+**Changes:** cropped visual reference; created fictional player portraits with separate kit, background and three age variants; corrected youthful jersey and jaw-edge color.
+
+**License for these three individual adapted portraits:** [CC BY-SA 3.0 Unported](https://creativecommons.org/licenses/by-sa/3.0/). This attribution and license apply only to the listed portraits.
