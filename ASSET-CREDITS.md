@@ -84,3 +84,11 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Arquivos / Files:** `face-db/13-Serbia-Defender-h.jpg`, `face-db/19-Serbia-Defender-h.jpg`, `face-db/30-Serbia-Defender-h.jpg`.
 
 **Alterações / Changes:** recorte de referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
+
+### Sigmund Freud by Max Halberstadt, 1909
+
+**Referência / Reference:** [Sigmund Freud by Max Halberstadt, 1909](<https://commons.wikimedia.org/wiki/File:Sigmund_Freud_by_Max_Halberstadt_1909_cph.3c33801.jpg>), Max Halberstadt / Library of Congress. Fotografia de 1909 em domínio público / 1909 public-domain photograph ([Public Domain Mark](https://creativecommons.org/publicdomain/mark/1.0/)).
+
+**Arquivos / Files:** `face-db/13-Sweden-Goalkeeper-r.jpg`, `face-db/19-Sweden-Goalkeeper-r.jpg`, `face-db/30-Sweden-Goalkeeper-r.jpg`.
+
+**Alterações / Changes:** recorte de referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
