@@ -330,3 +330,21 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
 
 **Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>).
+
+### Lakeith Standfield
+
+**Referência / Reference:** [Lakeith Standfield](<https://commons.wikimedia.org/wiki/File:Lakeith_Standfield.jpg>), Khaliqrashadabdul. [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>).
+
+**Arquivos / Files:** `face-db/13-Moldova-Goalkeeper-t.jpg`, `face-db/19-Moldova-Goalkeeper-t.jpg`, `face-db/30-Moldova-Goalkeeper-t.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+### Charles Dance 2012 (cropped)
+
+**Referência / Reference:** [Charles Dance 2012 (cropped)](<https://commons.wikimedia.org/wiki/File:Charles_Dance_2012_(cropped).jpg>), Alan Chang. [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
+
+**Arquivos / Files:** `face-db/13-Albania-Defender-t.jpg`, `face-db/19-Albania-Defender-t.jpg`, `face-db/30-Albania-Defender-t.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+**Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
