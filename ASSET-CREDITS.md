@@ -68,3 +68,19 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 
 **Licença dos retratos derivados individuais / License for the individual adapted portraits:** [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>).
 
+
+### SeanPennAAFeb09
+
+**Referência / Reference:** [SeanPennAAFeb09](<https://commons.wikimedia.org/wiki/File:SeanPennAAFeb09.jpg>), Chrisa Hickey. [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0/>).
+
+**Arquivos / Files:** `face-db/13-Croatia-Midfielder-h.jpg`, `face-db/19-Croatia-Midfielder-h.jpg`, `face-db/30-Croatia-Midfielder-h.jpg`.
+
+**Alterações / Changes:** recorte de referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
+
+### Michael Phelps (701962583) (1)
+
+**Referência / Reference:** [Michael Phelps (701962583) (1)](<https://commons.wikimedia.org/wiki/File:Michael_Phelps_(701962583)_(1).jpg>), JD Lasica. [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>).
+
+**Arquivos / Files:** `face-db/13-Serbia-Defender-h.jpg`, `face-db/19-Serbia-Defender-h.jpg`, `face-db/30-Serbia-Defender-h.jpg`.
+
+**Alterações / Changes:** recorte de referência visual; criação de jogador fictício com uniforme e cenário próprios e variações de idade / cropped visual reference; created a fictional player with original uniform, setting and age variants.
