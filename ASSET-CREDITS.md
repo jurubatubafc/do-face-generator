@@ -234,3 +234,31 @@ Licenses for the adapted portraits below apply only to the listed files, not to 
 **Arquivos / Files:** `face-db/13-United States-Forward-q.jpg`, `face-db/19-United States-Forward-q.jpg`, `face-db/30-United States-Forward-q.jpg`.
 
 **Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+### Jared Leto, 2013 SXSW
+
+**Referência / Reference:** [Jared Leto, 2013 SXSW](<https://commons.wikimedia.org/wiki/File:Jared_Leto,_2013_SXSW.jpg>), Nan Palmero. [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>).
+
+**Arquivos / Files:** `face-db/13-Algeria-Forward-z.jpg`, `face-db/19-Algeria-Forward-z.jpg`, `face-db/30-Algeria-Forward-z.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+### Eminem-02-mika (cropped 3x4)
+
+**Referência / Reference:** [Eminem-02-mika (cropped 3x4)](<https://commons.wikimedia.org/wiki/File:Eminem-02-mika_(cropped_3x4).jpg>), Mika-photography. [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+**Arquivos / Files:** `face-db/13-Serbia-Midfielder-z.jpg`, `face-db/19-Serbia-Midfielder-z.jpg`, `face-db/30-Serbia-Midfielder-z.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+**Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+### De Bruyne (cropped)
+
+**Referência / Reference:** [De Bruyne (cropped)](<https://commons.wikimedia.org/wiki/File:De_Bruyne_(cropped).jpg>), Kirill Venediktov. [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
+
+**Arquivos / Files:** `face-db/13-France-Goalkeeper-x.jpg`, `face-db/19-France-Goalkeeper-x.jpg`, `face-db/30-France-Goalkeeper-x.jpg`.
+
+**Alterações / Changes:** recorte para referência facial e criação de personagem fictício com uniforme, cenário e idades próprios / cropped facial reference; created fictional player with own kit, environment and age variants.
+
+**Licença das três adaptações individuais / License for the three individual adapted portraits:** [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>).
